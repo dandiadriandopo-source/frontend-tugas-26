@@ -1,0 +1,39 @@
+.mynavbar ul {
+  padding: 13px 0px 13px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mynavbar {
+  width: 78vw;
+  margin-left: 10px;
+}
+
+.mynavbar ul input {
+  width: 200px;
+  padding: 5px;
+  border-radius: 5px;
+  font-size: 10px;
+  outline: none;
+  border: 0px;
+  background-color: rgb(255, 255, 255);
+}
+
+.mynavbar ul li {
+  list-style-type: none;
+  padding-bottom: 10px;
+}
+
+.mynavbar ul li ul li {
+  display: flex;
+  justify-content: space-between;
+  margin-left: 5px;
+  border-radius: 5px;
+  padding: 5px 30px 5px 30px;
+  color: white;
+}
+
+.mynavbar ul li ul li:hover {
+  background-color: #ffffff35;
+}

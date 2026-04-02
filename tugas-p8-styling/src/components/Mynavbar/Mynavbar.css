@@ -1,0 +1,9 @@
+.mynavbar ul {
+  padding: 20px;
+  display: flex;
+}
+
+.mynavbar ul li {
+  list-style-type: none;
+  padding-bottom: 10px;
+}

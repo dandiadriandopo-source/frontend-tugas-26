@@ -1,0 +1,35 @@
+.sidebar-logo {
+  text-align: center;
+}
+
+.sidebar {
+  padding: 0;
+  background-color: #f4f4f4;
+}
+
+.sidebar ul {
+  margin-left: 20px;
+  margin-top: 40px;
+}
+
+.sidebar ul li {
+  width: 100%;
+  list-style-type: none;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  padding: 10px 0px 10px 0px;
+  transition: all 0.3s ease-in-out;
+  width: 100%;
+  color: rgb(41, 137, 255);
+}
+
+.sidebar ul li a {
+  text-decoration: none;
+  font-weight: 300;
+  padding: 10px 100px 10px 10px;
+}
+
+.sidebar ul li:hover {
+  background-color: rgb(224, 224, 224);
+  transition: all 0.3s ease-in-out;
+}
