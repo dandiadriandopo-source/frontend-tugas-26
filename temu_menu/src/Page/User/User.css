@@ -1,0 +1,150 @@
+.container-user {
+  padding: 20px 30px;
+  background-color: #f6f7f9;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.user-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.search-input {
+  width: 500px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 12px;
+  background-color: #f1f3f5;
+  outline: none;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.search-input:focus {
+  box-shadow: 0 0 0 2px #cfe8d5;
+}
+
+.btn-group button {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.btn-add {
+  background-color: #ff9f29;
+  color: #fff;
+  margin-right: 10px;
+}
+
+.btn-add:hover {
+  background-color: #e88b18;
+}
+
+.btn-logout {
+  background-color: #eb3030;
+  color: white;
+}
+
+.btn-logout:hover {
+  background-color: #c62828;
+}
+
+.user-title {
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.table-wrapper {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background-color: #f9fafb;
+}
+
+th {
+  text-align: left;
+  padding: 12px;
+  font-size: 13px;
+  color: #777;
+  text-transform: uppercase;
+}
+
+td {
+  padding: 12px;
+  font-size: 14px;
+  color: #444;
+  border-top: 1px solid #f1f1f1;
+}
+
+tbody tr:hover {
+  background-color: #fafafa;
+}
+
+.profile-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.badge {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.badge.active {
+  background-color: #e6f7ec;
+  color: #2e7d32;
+}
+
+.badge.inactive {
+  background-color: #fdecea;
+  color: #c62828;
+}
+
+.action-btn {
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  margin-right: 5px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+/* Edit */
+.btn-edit {
+  background-color: #e3f2fd;
+  color: #1976d2;
+}
+
+.btn-edit:hover {
+  background-color: #bbdefb;
+}
+
+/* Delete */
+.btn-delete {
+  background-color: #fdecea;
+  color: #d32f2f;
+}
+
+.btn-delete:hover {
+  background-color: #f8caca;
+}

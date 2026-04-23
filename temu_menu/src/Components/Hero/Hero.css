@@ -1,0 +1,39 @@
+.hero {
+  padding: 100px 0px;
+}
+
+.hero .hero-desc {
+  color: #faf8f1;
+  width: 60%;
+}
+
+.hero .hero-desc h2 {
+  font-weight: bolder;
+  font-size: 30px;
+}
+
+.hero .hero-desc p {
+  width: 90%;
+}
+
+.hero .hero-image {
+  width: 40%;
+}
+
+.hero .hero-desc button {
+  border: 0;
+  background-color: #ff9f29;
+  border-radius: 10px;
+  padding: 7px 15px;
+}
+
+.hero .hero-desc button:hover {
+  color: #2c3333;
+  background-color: #ffab44;
+  transition: all 0.3s ease;
+}
+
+.hero .hero-desc button:active {
+  background-color: #88a47c;
+  transform: scale(1.03);
+}

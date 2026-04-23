@@ -1,0 +1,54 @@
+.container {
+  padding: 30px 10px;
+}
+
+.land-nav-wrapper {
+  padding: 10px 20px;
+  border-radius: 30px;
+  background-color: #faf8f1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.land-nav-wrapper .logo {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.land-nav-wrapper .nav-menu ul {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+.land-nav-wrapper .nav-menu ul li {
+  color: #2c3333;
+  font-size: medium;
+  padding: 0px 20px;
+  cursor: pointer;
+}
+
+.land-nav-wrapper .nav-menu ul li a {
+  color: #2c3333;
+  text-decoration: none;
+}
+
+.land-nav-wrapper .nav-menu ul li a:hover,
+.land-nav-wrapper .nav-menu ul li:hover {
+  color: #88a47c;
+  text-decoration: overline;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.land-nav-wrapper .nav-menu .btn-logout {
+  border: 0;
+  background-color: #ff9f29;
+  padding: 2px 10px;
+  color: #2c3333;
+  border-radius: 5px;
+}

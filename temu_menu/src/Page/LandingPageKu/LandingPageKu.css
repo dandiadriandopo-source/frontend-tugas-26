@@ -1,0 +1,249 @@
+:root {
+  --primary-color: #88a47c;
+  --accent-color: #ff9f29;
+  --bg-light: #faf8f1;
+  --text-dark: #2c3333;
+  --text-light: #faf8f1;
+  --card-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.container-landing-page {
+  background-image: url("../../../public/food/landingPage.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.menu-populer-wrapper {
+  background-color: var(--bg-light);
+  padding: 80px 10%;
+  border-radius: 40px 40px 0 0;
+  margin-top: -40px;
+}
+
+.menu-populer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.menu-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: var(--card-shadow);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.menu-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--accent-color);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.menu-card h5 {
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.menu-card .rate-tag {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: bold;
+  color: var(--accent-color);
+}
+
+.key-benefits {
+  padding: 80px 10%;
+  background-color: #ffffff;
+}
+
+.key-benefits ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 0;
+  margin-top: 40px;
+}
+
+.key-benefits ul li {
+  list-style: none;
+  padding: 30px;
+  background: var(--bg-light);
+  border-radius: 20px;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.benefit-number h1 {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin: 0;
+}
+
+.container-ie {
+  padding: 100px 10%;
+  background-color: var(--bg-light);
+}
+
+.testi-wrapper {
+  background-color: var(--primary-color);
+  color: var(--text-light);
+  border-radius: 30px;
+  padding: 60px;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.testi-wrapper img {
+  border-radius: 20px;
+  box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.1);
+}
+
+.subs-wrapper {
+  padding: 100px 10%;
+  background-color: #ffffff;
+}
+
+.subs-card-wrapper {
+  display: flex;
+  gap: 30px;
+  margin-top: 50px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.subs-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: var(--card-shadow);
+  width: 100%;
+  max-width: 450px;
+  border: 2px solid transparent;
+  display: flex;
+  flex-direction: column;
+}
+
+.subs-card:hover {
+  border-color: var(--primary-color);
+}
+
+.list-benefit {
+  margin: 30px 0;
+  padding-top: 30px;
+  border-top: 1px solid #eee;
+  flex-grow: 1;
+}
+
+.list-benefit ul {
+  padding: 0;
+}
+
+.list-benefit ul li {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  list-style: none;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.subs-card button {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.subs-card button:hover {
+  opacity: 0.9;
+}
+
+.category-wrapper {
+  background-color: var(--accent-color);
+  padding: 60px 0;
+  color: white;
+}
+
+.category-side {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.card-category {
+  padding: 12px 30px;
+  border: 2px solid white;
+  border-radius: 50px;
+  font-weight: 600;
+  text-transform: capitalize;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card-category:hover {
+  background: white;
+  color: var(--accent-color);
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.8rem;
+  margin-bottom: 40px;
+}
+
+.text-muted {
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+.rate-tag {
+  background: #fff9f0;
+  color: #ff9f29;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.stats-bar {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px 0;
+  background: #2c3333;
+  color: white;
+  border-radius: 20px;
+  margin: 40px 0;
+}
+
+.stat-item h2 {
+  color: #ff9f29;
+  margin: 0;
+}

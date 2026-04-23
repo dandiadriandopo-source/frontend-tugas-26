@@ -1,0 +1,21 @@
+/* Styling tambahan untuk preview gambar di Edit Mode */
+.image-preview-container {
+  margin-top: 10px;
+  border: 2px dashed #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  background: #fff;
+}
+
+.image-preview {
+  max-width: 100%;
+  max-height: 200px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.file-input {
+  cursor: pointer;
+}

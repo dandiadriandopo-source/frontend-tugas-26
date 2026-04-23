@@ -1,0 +1,20 @@
+.footer-wrapper {
+  background-color: #ff9f29;
+  padding: 40px;
+  text-align: center;
+}
+
+.footer-wrapper .logo-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-wrapper h4 {
+  font-weight: bold;
+  margin: 0;
+}
+
+.footer-wrapper p {
+  margin: 0;
+}

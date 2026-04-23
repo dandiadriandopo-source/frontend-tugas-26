@@ -1,0 +1,40 @@
+.card-recipes {
+  border-radius: 10px;
+  display: grid;
+  padding: 20px;
+  margin: 10px 20px 10px 0;
+  border: 3px solid #fafafa;
+  background-color: #faf8f1;
+  grid-template-columns: repeat(auto-fill, minmax(100%, 1fr));
+}
+
+.card-recipes:hover {
+  border: 3px solid #ff9f29;
+}
+
+.recipes-button button {
+  border: 0;
+  background-color: #88a47c;
+  padding: 5px 10px;
+  border-radius: 5px;
+  margin-right: 10px;
+  margin-top: 10px;
+}
+
+.recipes-button button:hover {
+  background-color: #ff9f29;
+}
+
+.card-recipes img {
+  border-radius: 130px;
+}
+
+.card-recipes .desc-recipes h4,
+.card-recipes .desc-recipes p {
+  margin: 0;
+}
+
+.card-recipes .desc-recipes h4 {
+  margin-top: 20px;
+  font-weight: bold;
+}
